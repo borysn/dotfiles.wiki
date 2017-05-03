@@ -10,7 +10,7 @@ installation notes for gentoo OS
 1. manually set date
     - `$ date MMDDHHMMYYYY`
 1. download stage-3 tarball (current-stage3-amd64-systemd)
-    - https://www.gentoo.org/downloads/mirrors
+    - [gentoo mirrors](https://www.gentoo.org/downloads/mirrors)
         - US -> OSSU -> releases -> amd64 -> autobuilds
 1. verify stage-3 tarball integriy
     - `$ openssl dgst -r -sha512 stage-3.tar.bz2`
@@ -27,7 +27,7 @@ installation notes for gentoo OS
     - `$ tar xjf ... --xattrs --numeric-owner -C /mnt/gentoo`
 1. copy system config
     - `dotfiles/os/gentoo/desktop/etc/**`
-    - can remove `../portage/postync.d/eix` for now
+    - can remove [eix file for now](os/gentoo/desktop/etc/portage/postsync.d/eix) for now
     - ignore any overlay errors for now
 1. unmount all drives using unmount script
 
@@ -56,7 +56,7 @@ installation notes for gentoo OS
     - install gentoo sources
         - `$ emerge gentoo-sources`
     - copy kernel config
-        - (.config)[os/gentoo/desktop/usr/src/linux/.config]
+        - [.config](os/gentoo/desktop/usr/src/linux/.config)
     - build kernel
         - first save moved config
             - `$ make menuconfig`
@@ -69,7 +69,7 @@ installation notes for gentoo OS
     1. neovim-pyhthon-client
     1. bash-completion
 1. install required system & user applications/libraries
-    - (app list)[os/gentoo/desktop/applist]
+    - [app list](os/gentoo/desktop/applist)
     - if receiving an error saying `/usr/bin: file not recognized: Is a directory`
         - `$ unset path && source /etc/profile`
 1. generate initramfs         
