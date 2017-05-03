@@ -1,4 +1,4 @@
 # dotfiles wiki
 
 ## index
-* [gentoo-install](/gentoo-install)
+* [gentoo-install](wiki/gentoo-install)
