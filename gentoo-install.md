@@ -66,15 +66,14 @@ installation notes for gentoo OS
 1. initial world update for systemd
     - `$ emerge -a --update --deep --with-bdeps=y --newuse @world`
 1. install some packages to aide in installation process
-    1. neovim-pyhthon-client
-    1. bash-completion
+    1. `$ emerge neovim-pyhthon-client bash-completion`
 1. install required system & user applications/libraries
     - [app list](os/gentoo/desktop/applist)
     - if receiving an error saying `/usr/bin: file not recognized: Is a directory`
         - `$ unset path && source /etc/profile`
 1. generate initramfs         
     - install genkernel-next
-    - `$ enkernel --install initramfs`
+    - `$ genkernel --install initramfs`
 1. bootloader
     - first unmerge systemd & emerge systemd-boot
     - `$ bootctl install`
@@ -92,3 +91,5 @@ installation notes for gentoo OS
     - `$ emerge layman`
     - `$ layman -a ...`
         - 0x4d4c betagarden dotnet fkmclane hossie petkovich steam-overlay vifino-overlay`
+1. move portage postsync eix script back
+    - `$ cp dotfiles/os/gentoo/desktop/etc/portage/postsync.d/eix /etc/portage/postsync.d/`
