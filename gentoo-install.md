@@ -27,7 +27,7 @@ installation notes for gentoo OS
     - `$ tar xjf ... --xattrs --numeric-owner -C /mnt/gentoo`
 1. copy system config
     - `dotfiles/os/gentoo/desktop/etc/**`
-    - can remove [eix file for now](os/gentoo/desktop/etc/portage/postsync.d/eix) for now
+    - can remove portage postsync eix script [file](os/gentoo/desktop/etc/portage/postsync.d/eix) for now
     - ignore any overlay errors for now
 1. unmount all drives using unmount script
 
