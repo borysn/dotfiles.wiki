@@ -87,7 +87,7 @@ installation notes for gentoo OS
 1. add user
     - create group dev
         - `$ groupadd dev`
-    - `$ useradd -M -d /home/USERNAME -U -G dev,wheel,video,audio,docker,input,plugdev,systemd-journal,portage -s /bin/zsh USERNAME`
+    - `$ useradd -M -d /home/USERNAME -U -G dev,wheel,video,audio,docker,input,plugdev,systemd-journal,portage,docker -s /bin/zsh USERNAME`
         - *the above command implies you already have your home dir stored somehwere*
     - set passwd
         - `$ passwd USERNAME`
