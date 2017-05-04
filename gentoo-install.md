@@ -67,10 +67,11 @@ installation notes for gentoo OS
     - `$ emerge -a --update --deep --with-bdeps=y --newuse @world`
 1. install some packages to aide in installation process
     1. `$ emerge neovim-pyhthon-client bash-completion`
-1. install required system & user applications/libraries
-    - [app list](os/gentoo/desktop/applist)
     - if receiving an error saying `/usr/bin: file not recognized: Is a directory`
         - `$ unset path && source /etc/profile`
+1. install required system applications/libraries
+    - [sys app list](os/gentoo/desktop/sysapplist)
+    - `$ emerge -a $(< sysapplist)`
 1. generate initramfs         
     - install genkernel-next
     - `$ genkernel --install initramfs`
@@ -84,9 +85,16 @@ installation notes for gentoo OS
     - create group dev
         - `$ groupadd dev`
     - `$useradd -U -G dev,wheel,video,audio,docker,input,plugdev,systemd-journal,portage,shutdown`
+1. wrap up
+    - exit chroot
+    - unmount all drive using unmount script
+    - reboot
 
 ## post install
 
+1. install required system applications/libraries
+    - [user app list](os/gentoo/desktop/userapplist)
+        - `$ emerge $(< test)`
 1. add overlays
     - `$ emerge layman`
     - `$ layman -a ...`
