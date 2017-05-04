@@ -4,6 +4,19 @@ installation notes for gentoo OS
 
 *systemd, lvm, uefi*
 
+# notes
+
+* **official** [gentoo handbook](https://wiki.gentoo.org/wiki/Handbook:Main_Page)
+    - read thoroughly!
+    - reference for everything gentoo!
+* this setup is for my personal desktop & laptop
+    - `/etc/**`, `/usr/**`, `/boot/**`
+        - if you decide to copy everything
+            - you'll want to step through all config files and make any necessary adjustments
+    - there are install steps not explicitly stated
+    - your system configuration may require other steps
+    - again, always reference the **official** [gentoo handbook](https://wiki.gentoo.org/wiki/Handbook:Main_Page)
+
 ## prep
 
 1. boot system rescue cd in efi mode
