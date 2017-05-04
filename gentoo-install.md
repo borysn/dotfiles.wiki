@@ -2,6 +2,8 @@
 
 installation notes for gentoo OS
 
+*systemd, lvm, uefi*
+
 ## prep
 
 1. boot system rescue cd in efi mode
