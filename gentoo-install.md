@@ -87,7 +87,7 @@ installation notes for gentoo OS
 1. add user
     - create group dev
         - `$ groupadd dev`
-    - `$useradd -U -G dev,wheel,video,audio,docker,input,plugdev,systemd-journal,portage,shutdown`
+    - `$ useradd -U -G dev,wheel,video,audio,docker,input,plugdev,systemd-journal,portage,shutdown`
 1. wrap up
     - exit chroot
     - unmount all drive using unmount script
