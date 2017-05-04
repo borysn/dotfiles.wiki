@@ -97,7 +97,7 @@ installation notes for gentoo OS
 
 1. install required system applications/libraries
     - [user app list](os/gentoo/desktop/userapplist)
-        - `$ emerge $(< test)`
+        - `$ emerge -a $(< test)`
 1. add overlays
     - `$ emerge layman`
     - `$ layman -a ...`
