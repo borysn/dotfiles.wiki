@@ -72,6 +72,7 @@ installation notes for gentoo OS
 1. install required system applications/libraries
     - [sys app list](os/gentoo/desktop/sysapplist)
     - `$ emerge -a $(< sysapplist)`
+1. enable any required services
 1. generate initramfs         
     - install genkernel-next
     - `$ genkernel --install initramfs`
