@@ -31,11 +31,13 @@ installation notes for gentoo OS
     - `dotfiles/os/gentoo/desktop/etc/**`
     - can remove portage postsync eix script [file](os/gentoo/desktop/etc/portage/postsync.d/eix) for now
     - ignore any overlay errors for now
-1. unmount all drives using unmount script
+1. unmount all drives using [unmount script](os/gentoo/desktop/extra/mountgentoodrivesu)
+    - `$ ./mountgentoodrivesu`
 
 ## install
 
-1. remount all drives with mount script
+1. remount all drives using [mount script](os/gentoo/desktop/extra/mountgentoodrives)
+    - `$ ./mountgentoodrives`
 1. chroot into gentoo install
     - `$ chroot /mnt/gentoo /bin/bash`
 1. check date/time is correct
@@ -72,7 +74,7 @@ installation notes for gentoo OS
     - if receiving an error saying `/usr/bin: file not recognized: Is a directory`
         - `$ unset path && source /etc/profile`
 1. install required system applications/libraries
-    - [sys app list](os/gentoo/desktop/sysapplist)
+    - [sys app list](os/gentoo/desktop/extra/sysapplist)
     - `$ emerge -a $(< sysapplist)`
 1. enable any required services
 1. generate initramfs         
@@ -98,12 +100,12 @@ installation notes for gentoo OS
 
 ## post install
 
-1. install required system applications/libraries
-    - [user app list](os/gentoo/desktop/userapplist)
-        - `$ emerge -a $(< test)`
 1. add overlays
     - `$ emerge layman`
     - `$ layman -a ...`
         - 0x4d4c betagarden dotnet fkmclane hossie petkovich steam-overlay vifino-overlay`
+1. install required system applications/libraries
+    - [user app list](os/gentoo/desktop/extra/userapplist)
+        - `$ emerge -a $(< test)`
 1. move portage postsync eix script back
     - `$ cp dotfiles/os/gentoo/desktop/etc/portage/postsync.d/eix /etc/portage/postsync.d/`
