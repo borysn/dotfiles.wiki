@@ -122,3 +122,6 @@ installation notes for gentoo OS
         - `$ emerge -a $(< test)`
 1. move portage postsync eix script back
     - `$ cp os/gentoo/desktop/etc/portage/postsync.d/eix /etc/portage/postsync.d/`
+
+## questions, comments, concerns?
+probably want to head on over to the **official** [gentoo handbook](https://wiki.gentoo.org/wiki/Handbook:Main_Page)
