@@ -122,6 +122,10 @@ installation notes for gentoo OS
 
 ## post install
 
+1. fonts
+    - a pain to get, so i stored them, don't sue me, is it ok?
+        - [siji](../blob/master/.local/share/fonts/siji)
+        - [ionicons](../blob/master/.local/share/fonts/ionicons)
 1. add overlays
     - `$ emerge layman`
     - `$ layman -a ...`
