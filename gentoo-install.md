@@ -27,7 +27,7 @@ installation notes for gentoo OS
 1. download stage-3 tarball (current-stage3-amd64-systemd)
     - [gentoo mirrors](https://www.gentoo.org/downloads/mirrors)
         - US -> OSSU -> releases -> amd64 -> autobuilds
-1. verify stage-3 tarball integriy
+1. verify stage-3 tarball integrity
     - `$ openssl dgst -r -sha512 stage-3.tar.bz2`
     - `$ openssl dgst -r -whirlpool stage-3.tar.bz2`
     - `$ gpg --verify stage3.bz2.DIGESTS.asc`
@@ -54,14 +54,8 @@ installation notes for gentoo OS
 1. chroot into gentoo install
     - `$ chroot /mnt/gentoo /bin/bash`
 1. check date/time is correct
-1. set system time to utc
+1. set hardware clock to utc
     - `$ hwclock --systohc --utc`
-1. update portage
-    - sync
-        - `$ emerge-webrsync && emerge --sync --quiet`
-    - create `/usr/portage/distfiles` dir
-        - copy jdk & jre tars (if necessary)
-            - used for oracl jdk/jre
 1. config locale
     - `$ nano -w /etc/locale.gen`
         - uncomment `en_US.UTF-8 UTF-8`
@@ -69,6 +63,9 @@ installation notes for gentoo OS
         - `$ locale-gen`
     - `$ eselect locale list`
         - select en_US.utf8
+1. config timezone
+    - `$ echo "America/Chicago" > /etc/timezone
+    - `$ emerge --config sys-libs/timezone-data`
 1. building the kernel
     - install gentoo sources
         - `$ emerge gentoo-sources`
@@ -80,16 +77,28 @@ installation notes for gentoo OS
             - load .config file
             - save & exit
         - `$ make -j9 -l8 && make modules_install && make install`
+1. update portage
+    - sync
+        - `$ emerge-webrsync && emerge --sync --quiet`
+    - create `/usr/portage/distfiles` dir
+        - copy jdk/jre tars (if necessary)
+            - used for oracle-(jdk/jre)-bin install
 1. initial world update for systemd
     - `$ emerge -a --update --deep --with-bdeps=y --newuse @world`
 1. install some packages to aide in installation process
-    1. `$ emerge neovim-pyhthon-client bash-completion`
+    1. `$ emerge neovim bash-completion`
     - if receiving an error saying `/usr/bin: file not recognized: Is a directory`
         - `$ unset path && source /etc/profile`
 1. install required system applications/libraries
     - [sys app list](../blob/master/os/gentoo/desktop/extra/sysapplist)
     - `$ emerge -a $(< sysapplist)`
+        - **nvidia notes**
+            - `$ eselect opengl set nvidia`
+            - `$ eselect opencl set nvidia`
+    - [eprl.py](../blob/master/os/gentoo/desktop/extra/eprl.py)
+        - use if packages break and you want to remove items from `$ emerge --resume` list
 1. enable any required services
+    - `$ systemctl enable ...<tab list>...`
 1. generate initramfs         
     - install genkernel-next
     - `$ genkernel --install initramfs`
@@ -103,12 +112,12 @@ installation notes for gentoo OS
     - create group dev
         - `$ groupadd dev`
     - `$ useradd -M -d /home/USERNAME -U -G dev,wheel,video,audio,docker,input,plugdev,systemd-journal,portage,docker -s /bin/zsh USERNAME`
-        - *the above command implies you already have your home dir stored somehwere*
+        - *the above command implies you already have your home dir stored somewhere*
     - set passwd
         - `$ passwd USERNAME`
 1. wrap up
     - exit chroot
-    - unmount all drive using unmount script
+    - unmount all drive using [unmount script](../blob/master/os/gentoo/desktop/extra/mountgentoodrivesu)
     - reboot
 
 ## post install
@@ -116,12 +125,28 @@ installation notes for gentoo OS
 1. add overlays
     - `$ emerge layman`
     - `$ layman -a ...`
-        - 0x4d4c betagarden dotnet fkmclane hossie petkovich steam-overlay vifino-overlay`
-1. install required system applications/libraries
+        - 0x4d4c betagarden dotnet fkmclane hossie petkovich steam-overlay vifino-overlay
+        - check `/etc/portage/repos.conf/*.conf` files, and enable auto sync
+1. install required user applications/libraries
     - [user app list](../blob/master/os/gentoo/desktop/extra/userapplist)
-        - `$ emerge -a $(< test)`
+        - `$ emerge -a $(< userapplist)`
 1. move portage postsync eix script back
     - `$ cp os/gentoo/desktop/etc/portage/postsync.d/eix /etc/portage/postsync.d/`
+
+## troubleshooting
+
+*things will break, use tools/docs/forums/google/irc*
+
+1. **dmesg** is great investigating kernel/hardware issues
+    - `$ dmesg | grep -i error`
+    - `$ dmesg | grep -i fail`
+1. **journalctl** is great for investigating systemd services
+    - `$ journalctl -xe` + <PgUp>
+1. **/var/log** and **cat**
+    - `$ cd /var/log && cat ./* | less`
+       - all the logs!
+1. [Linux debugging tools you'll love!](https://jvns.ca/blog/2016/09/07/new-zine-linux-debugging-tools-youll-love/)
+    - great article by Julia Evans
 
 ## questions, comments, concerns?
 probably want to head on over to the **official** [gentoo handbook](https://wiki.gentoo.org/wiki/Handbook:Main_Page)
