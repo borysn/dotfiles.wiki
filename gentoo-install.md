@@ -130,6 +130,8 @@ installation notes for gentoo OS
 1. install required user applications/libraries
     - [userapplist](../blob/master/os/gentoo/desktop/extra/userapplist)
         - `$ emerge -a $(< userapplist)`
+    - [eprl.py](../blob/master/os/gentoo/desktop/extra/eprl.py)
+        - use if packages break and you want to remove items from `$ emerge --resume` list
 1. move portage postsync eix script back
     - `$ cp os/gentoo/desktop/etc/portage/postsync.d/eix /etc/portage/postsync.d/`
 
