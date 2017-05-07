@@ -22,8 +22,10 @@ installation notes for gentoo OS
 1. boot system rescue cd in efi mode
 1. connect to network
     - `$ nmtui`
-1. manually set date
+1. manually set date time
     - `$ date MMDDHHMMYYYY`
+    - I use a systemd service called tlsdate to auto update time, 
+      the package is installed in a later step
 1. download stage-3 tarball (current-stage3-amd64-systemd)
     - [gentoo mirrors](https://www.gentoo.org/downloads/mirrors)
         - US -> OSSU -> releases -> amd64 -> autobuilds
