@@ -139,7 +139,7 @@ installation notes for gentoo OS
 
 *things will break*, use tools/docs/forums/google/irc to fix them!
 
-1. **dmesg** is great investigating kernel/hardware issues
+1. **dmesg** is great for investigating kernel/hardware issues
     - `$ dmesg | grep -i error`
     - `$ dmesg | grep -i fail`
 1. **journalctl** is great for investigating systemd services
