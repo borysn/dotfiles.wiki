@@ -67,8 +67,8 @@ installation notes for gentoo OS
     - `$ echo "America/Chicago" > /etc/timezone
     - `$ emerge --config sys-libs/timezone-data`
 1. building the kernel
-    - install gentoo sources
-        - `$ emerge gentoo-sources`
+    - install gentoo sources & pciutils 
+        - `$ emerge gentoo-sources pciutils`
     - copy kernel config
         - [.config](../blob/master/os/gentoo/desktop/usr/src/linux/.config)
     - build kernel
