@@ -137,7 +137,7 @@ installation notes for gentoo OS
 
 ## troubleshooting
 
-*things will break, use tools/docs/forums/google/irc*
+*things will break*, use tools/docs/forums/google/irc to fix them!
 
 1. **dmesg** is great investigating kernel/hardware issues
     - `$ dmesg | grep -i error`
