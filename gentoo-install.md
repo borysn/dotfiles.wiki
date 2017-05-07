@@ -90,7 +90,7 @@ installation notes for gentoo OS
     - if receiving an error saying `/usr/bin: file not recognized: Is a directory`
         - `$ unset path && source /etc/profile`
 1. install required system applications/libraries
-    - [sys app list](../blob/master/os/gentoo/desktop/extra/sysapplist)
+    - [sysapplist](../blob/master/os/gentoo/desktop/extra/sysapplist)
     - `$ emerge -a $(< sysapplist)`
         - **nvidia notes**
             - `$ eselect opengl set nvidia`
@@ -128,7 +128,7 @@ installation notes for gentoo OS
         - 0x4d4c betagarden dotnet fkmclane hossie petkovich steam-overlay vifino-overlay
         - check `/etc/portage/repos.conf/*.conf` files, and enable auto sync
 1. install required user applications/libraries
-    - [user app list](../blob/master/os/gentoo/desktop/extra/userapplist)
+    - [userapplist](../blob/master/os/gentoo/desktop/extra/userapplist)
         - `$ emerge -a $(< userapplist)`
 1. move portage postsync eix script back
     - `$ cp os/gentoo/desktop/etc/portage/postsync.d/eix /etc/portage/postsync.d/`
