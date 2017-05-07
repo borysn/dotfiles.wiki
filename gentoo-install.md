@@ -44,12 +44,12 @@ installation notes for gentoo OS
     - `os/gentoo/desktop/etc/**`
     - can remove portage postsync eix script [file](../blob/master/os/gentoo/desktop/etc/portage/postsync.d/eix) for now
     - ignore any overlay errors for now
-1. unmount all drives using [unmount script](../blob/master/os/gentoo/desktop/extra/mountgentoodrivesu)
+1. unmount all drives using [unmount script](../blob/master/os/gentoo/extra/mountgentoodrivesu)
     - `$ ./mountgentoodrivesu`
 
 ## install
 
-1. remount all drives using [mount script](../blob/master/os/gentoo/desktop/extra/mountgentoodrives)
+1. remount all drives using [mount script](../blob/master/os/gentoo/extra/mountgentoodrives)
     - `$ ./mountgentoodrives`
 1. chroot into gentoo install
     - `$ chroot /mnt/gentoo /bin/bash`
@@ -90,12 +90,12 @@ installation notes for gentoo OS
     - if receiving an error saying `/usr/bin: file not recognized: Is a directory`
         - `$ unset path && source /etc/profile`
 1. install required system applications/libraries
-    - [sysapplist](../blob/master/os/gentoo/desktop/extra/sysapplist)
+    - [sysapplist](../blob/master/os/gentoo/extra/sysapplist)
     - `$ emerge -a $(< sysapplist)`
         - **nvidia notes**
             - `$ eselect opengl set nvidia`
             - `$ eselect opencl set nvidia`
-    - [eprl.py](../blob/master/os/gentoo/desktop/extra/eprl.py)
+    - [eprl.py](../blob/master/os/gentoo/extra/eprl.py)
         - use if packages break and you want to remove items from `$ emerge --resume` list
 1. enable any required services
     - `$ systemctl enable ...<tab list>...`
@@ -117,7 +117,7 @@ installation notes for gentoo OS
         - `$ passwd USERNAME`
 1. wrap up
     - exit chroot
-    - unmount all drive using [unmount script](../blob/master/os/gentoo/desktop/extra/mountgentoodrivesu)
+    - unmount all drive using [unmount script](../blob/master/os/gentoo/extra/mountgentoodrivesu)
     - reboot
 
 ## post install
@@ -132,9 +132,9 @@ installation notes for gentoo OS
         - 0x4d4c betagarden dotnet fkmclane hossie petkovich steam-overlay vifino-overlay
         - check `/etc/portage/repos.conf/*.conf` files, and enable auto sync
 1. install required user applications/libraries
-    - [userapplist](../blob/master/os/gentoo/desktop/extra/userapplist)
+    - [userapplist](../blob/master/os/gentoo/extra/userapplist)
         - `$ emerge -a $(< userapplist)`
-    - [eprl.py](../blob/master/os/gentoo/desktop/extra/eprl.py)
+    - [eprl.py](../blob/master/os/gentoo/extra/eprl.py)
         - use if packages break and you want to remove items from `$ emerge --resume` list
 1. move portage postsync eix script back
     - `$ cp os/gentoo/desktop/etc/portage/postsync.d/eix /etc/portage/postsync.d/`
