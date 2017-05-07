@@ -149,7 +149,7 @@ installation notes for gentoo OS
     - `$ dmesg | grep -i error`
     - `$ dmesg | grep -i fail`
 1. **journalctl** is great for investigating systemd services
-    - `$ journalctl -xe` + <PgUp>
+    - `$ journalctl -xe`
 1. **/var/log** and **cat**
     - `$ cd /var/log && cat ./* | less`
        - all the logs!
