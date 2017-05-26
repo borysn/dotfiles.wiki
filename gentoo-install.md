@@ -24,7 +24,7 @@ installation notes for gentoo OS
     - `$ nmtui`
 1. manually set date time
     - `$ date MMDDHHMMYYYY`
-    - I use a systemd service called tlsdate to auto update time, 
+    - I use [tlsdate](https://github.com/ioerror/tlsdate) to auto update time, 
       the package is installed in a later step
 1. download stage-3 tarball (current-stage3-amd64-systemd)
     - [gentoo mirrors](https://www.gentoo.org/downloads/mirrors)
