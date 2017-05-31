@@ -67,6 +67,8 @@ installation notes for gentoo OS
     - `$ eselect locale list`
         - select en_US.utf8
 1. config timezone
+    - first sync emerge
+        - `$ emerge --sync --quiet`
     - `$ echo "America/Chicago" > /etc/timezone
     - `$ emerge --config sys-libs/timezone-data`
 1. building the kernel
