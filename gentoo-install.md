@@ -22,9 +22,6 @@ installation notes for gentoo OS
 1. boot system rescue cd in efi mode
 1. connect to network
     - `$ nmtui`
-1. (optional) install git
-    - `$ emerge --sync`
-    - `$ emerge -a dev-vcs/git`
 1. manually set date time
     - `$ date MMDDHHMMYYYY`
     - I use [tlsdate](https://github.com/ioerror/tlsdate) to auto update time, 
@@ -46,6 +43,7 @@ installation notes for gentoo OS
 1. unpack stage3 tarball
     - `$ tar xjf ... --xattrs --numeric-owner -C /mnt/gentoo`
 1. copy system config
+    - `$ wget https://github.com/borysn/dotfiles/archive/master.zip`
     - `os/gentoo/desktop/etc/**`
     - can remove portage postsync eix script [file](../blob/master/os/gentoo/desktop/etc/portage/postsync.d/eix) for now
     - ignore any overlay errors for now
