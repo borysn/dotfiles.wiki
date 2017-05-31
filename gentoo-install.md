@@ -70,17 +70,6 @@ installation notes for gentoo OS
         - `$ emerge --sync --quiet`
     - `$ echo "America/Chicago" > /etc/timezone
     - `$ emerge --config sys-libs/timezone-data`
-1. building the kernel
-    - install gentoo sources & pciutils 
-        - `$ emerge gentoo-sources pciutils`
-    - copy kernel config
-        - [.config](../blob/master/os/gentoo/desktop/usr/src/linux/.config)
-    - build kernel
-        - first save moved config
-            - `$ make menuconfig`
-            - load .config file
-            - save & exit
-        - `$ make -j9 -l8 && make modules_install && make install`
 1. update portage
     - sync
         - `$ emerge-webrsync && emerge --sync --quiet`
@@ -93,6 +82,17 @@ installation notes for gentoo OS
     1. `$ emerge neovim bash-completion`
     - if receiving an error saying `/usr/bin: file not recognized: Is a directory`
         - `$ unset path && source /etc/profile`
+1. building the kernel
+    - install gentoo sources & pciutils 
+        - `$ emerge gentoo-sources pciutils`
+    - copy kernel config
+        - [.config](../blob/master/os/gentoo/desktop/usr/src/linux/.config)
+    - build kernel
+        - first save moved config
+            - `$ make menuconfig`
+            - load .config file
+            - save & exit
+        - `$ make -j9 -l8 && make modules_install && make install`
 1. install required system applications/libraries
     - [sysapplist](../blob/master/os/gentoo/extra/sysapplist)
     - `$ emerge -a $(< sysapplist)`
