@@ -22,6 +22,9 @@ installation notes for gentoo OS
 1. boot system rescue cd in efi mode
 1. connect to network
     - `$ nmtui`
+1. (optional) install git
+    - `$ emerge --sync`
+    - `$ emerge -a dev-vcs/git`
 1. manually set date time
     - `$ date MMDDHHMMYYYY`
     - I use [tlsdate](https://github.com/ioerror/tlsdate) to auto update time, 
