@@ -35,6 +35,7 @@ installation notes for gentoo OS
     - `$ gpg --verify stage3.bz2.DIGESTS.asc`
         - may need to import gpg key
 1. prepare drives
+    - create a 101MB (or 200MB) fat32 partition for uefi boot
     - setup lvm vg for gentoo, and then root & home lv's (SSD's)
     - setup var, tmp partitions (spindles eat r/w costs for builds)
 1. mount root to /mnt/gentoo
