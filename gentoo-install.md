@@ -112,6 +112,9 @@ installation notes for gentoo OS
     - `$ genkernel --install initramfs`
 1. bootloader
     - `$ bootctl install`
+1. intel microcode
+    - `$ emerge -a intel-microcode iucode_tool`
+    - `$ ucode_tool -S --write-earlyfw=/boot/intelucode /lib/firmware/intel-ucode/*`
 1. set root password
     - `$ passwd`
 1. add user
