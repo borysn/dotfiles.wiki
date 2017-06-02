@@ -111,9 +111,7 @@ installation notes for gentoo OS
     - install genkernel-next
     - `$ genkernel --install initramfs`
 1. bootloader
-    - first unmerge systemd & emerge systemd-boot
     - `$ bootctl install`
-    - unmerge systemd-boot & emerge systemd
 1. set root password
     - `$ passwd`
 1. add user
