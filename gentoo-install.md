@@ -145,8 +145,6 @@ installation notes for gentoo OS
         - `$ emerge -a $(< userapplist)`
     - [eprl](https://github.com/borysn/eprl)
         - use if packages break and you want to remove items from `$ emerge --resume` list
-1. move portage postsync eix script back
-    - `$ cp os/gentoo/desktop/etc/portage/postsync.d/eix /etc/portage/postsync.d/`
 
 ## troubleshooting
 
