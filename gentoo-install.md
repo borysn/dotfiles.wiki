@@ -131,6 +131,9 @@ installation notes for gentoo OS
 
 ## post install
 
+1. set nvim as system editor 
+    - `$ eselect editor set nvim`
+    - `$ eselect vi set nvim`
 1. fonts
     - a pain to get, so i stored them, don't sue me, is it ok?
         - [siji](../blob/master/.local/share/fonts/siji)
