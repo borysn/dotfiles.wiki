@@ -19,7 +19,7 @@ installation notes for gentoo OS
 
 ## prep
 
-1. boot system rescue cd in efi mode
+1. boot [system rescue cd](http://www.system-rescue-cd.org/) in efi mode
 1. connect to network
     - `$ nmtui`
 1. manually set date time
