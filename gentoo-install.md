@@ -48,7 +48,6 @@ installation notes for gentoo OS
             - i just take 100% size and subtract about 15G for a cache
         - `$ lvcreate --type cache --cachemode writethrough -L 15G -n homelv_cachepool gentoovg/homelv /dev/sdx`
         - `$ lvcreate -L 227G gentoovg -n rootlv /dev/sdxx`
-            - i just take 100% size and subtract about 15G for a cache
         - `$ lvcreate --type cache --cachemode writethrough -L 15G -n rootlv_cachepool gentoovg/rootlv /dev/sdx`
     - setup var, tmp partitions (spindles eat r/w costs for builds)
 1. mount root to /mnt/gentoo
