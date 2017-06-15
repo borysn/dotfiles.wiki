@@ -4,6 +4,12 @@ installation notes for gentoo OS
 
 *systemd, lvm, uefi*
 
+* [notes](#notes)
+* [prep](#prep)
+* [install](#install)
+* [post-install](#post-install)
+* [troubleshooting](#troubleshooting)
+
 ## notes
 
 * **official** [gentoo handbook](https://wiki.gentoo.org/wiki/Handbook:Main_Page)
