@@ -103,7 +103,7 @@ installation notes for gentoo OS
             - `$ make menuconfig`
             - load .config file
             - save & exit
-        - `$ make -j9 -l8 && make modules_install && make install`
+        - `$ make && make modules_install && make install`
 1. download oracle jdk/jre
     - `wget --no-cookies --no-check-certificate --header "Cookie: oraclelicense=accept-securebackup-cookie" http://download.oracle.com/otn-pub/java/jdk/8u131-b11/d54c1d3a095b4ff2b6607d096fa80163/jdk-8u131-linux-x64.tar.gz -P /usr/portage/distfiles`
     - `wget --no-cookies --no-check-certificate --header "Cookie: oraclelicense=accept-securebackup-cookie" http://download.oracle.com/otn-pub/java/jdk/8u131-b11/d54c1d3a095b4ff2b6607d096fa80163/jre-8u131-linux-x64.tar.gz -P /usr/portage/distfiles`
