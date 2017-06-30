@@ -57,7 +57,7 @@ installation notes for gentoo OS
     - `$ tar xjf ... --xattrs --numeric-owner -C /mnt/gentoo`
 1. copy system config
     - `$ wget https://github.com/borysn/dotfiles/archive/master.zip`
-    - `$ cp -rf dotfiles-master/os/gentoo/desktop/** /`
+    - `$ cp -rf dotfiles-master/os/gentoo/desktop/** /mnt/gentoo`
     - ignore any overlay errors for now
 1. unmount all drives using [unmount script](../blob/master/os/gentoo/extra/mountgentoodrivesu)
     - `$ ./mountgentoodrivesu`
