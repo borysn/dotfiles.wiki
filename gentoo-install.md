@@ -78,17 +78,15 @@ installation notes for gentoo OS
         - `$ locale-gen`
     - `$ eselect locale list`
         - select en_US.utf8
-1. config timezone
-    - first sync emerge
-        - `$ emerge --sync --quiet`
-    - `$ echo "America/Chicago" > /etc/timezone
-    - `$ emerge --config sys-libs/timezone-data`
 1. update portage
     - sync
         - `$ emerge-webrsync && emerge --sync --quiet`
     - create `/usr/portage/distfiles` dir
         - copy jdk/jre tars (if necessary)
             - used for oracle-(jdk/jre)-bin install
+1. config timezone
+    - `$ echo "America/Chicago" > /etc/timezone
+    - `$ emerge --config sys-libs/timezone-data`
 1. initial world update for systemd
     - `$ emerge -a --update --deep --with-bdeps=y --newuse @world`
 1. install some packages to aide in installation process
